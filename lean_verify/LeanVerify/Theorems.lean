@@ -1,0 +1,8 @@
+import LeanVerify.Refinement
+namespace LeanVerify
+#print axioms lensgraph_reentrancy_blocked
+#print axioms lensgraph_underpaid_rejected
+#print axioms lensgraph_zero_owner_rejected
+#print axioms lensgraph_mint_preserves_cap
+#print axioms lensgraph_mint_conserves_supply_diff
+end LeanVerify
